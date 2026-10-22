@@ -3,6 +3,14 @@
     <channel>
         <title>Outliner</title>
         <item>
+            <title>0.7</title>
+            <pubDate>Thu, 22 Oct 2026 10:46:58 +0100</pubDate>
+            <sparkle:version>86</sparkle:version>
+            <sparkle:shortVersionString>0.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/jralden/outliner-releases/releases/download/v0.7/Outliner-0.7.zip" length="2077068" type="application/octet-stream" sparkle:edSignature="GJLwzDpShS8sON0FVhhf1cnxfSSscV456/AbpYZJw89LxVWPdWXRwhGZsf5kvQ+SXuwaO6A+Bn0b+yurnkDtDw=="/>
+        </item>
+        <item>
             <title>0.6</title>
             <pubDate>Sun, 11 Oct 2026 11:17:59 +0100</pubDate>
             <sparkle:version>84</sparkle:version>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>0.5</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/jralden/outliner-releases/releases/download/v0.5/Outliner-0.5.zip" length="1848300" type="application/octet-stream" sparkle:edSignature="nN0GgOdw6OohZQRu40UwYYf8kXbzHKjwA+x7IV8izGkR2nXU/L49kEmCPwBeX5It5H3wp/vETUiQyaRbE/PmAA=="/>
-        </item>
-        <item>
-            <title>0.4</title>
-            <pubDate>Sat, 03 Oct 2026 08:45:45 +0100</pubDate>
-            <sparkle:version>76</sparkle:version>
-            <sparkle:shortVersionString>0.4</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/jralden/outliner-releases/releases/download/v0.4/Outliner-0.4.zip" length="1843357" type="application/octet-stream" sparkle:edSignature="x++Ls+v3EbSWJz3qLFWTZFhkV37L8cvuBXc2GpdUbNn7YeVL6kzh1JAXssDQ3MxGX54M/p4NmO1yX59g9XRYAg=="/>
         </item>
     </channel>
 </rss>
